@@ -1,0 +1,52 @@
+[
+  {
+    "Id": 1,
+    "Title": "тестування",
+    "Description": "протестувати програму",
+    "Deadline": "2020-01-01T00:00:00",
+    "Status": 0,
+    "ExecutorIds": []
+  },
+  {
+    "Id": 2,
+    "Title": "ООП",
+    "Description": "Курсова робота",
+    "Deadline": "2025-11-17T00:00:00",
+    "Status": 0,
+    "ExecutorIds": []
+  },
+  {
+    "Id": 3,
+    "Title": "Гра",
+    "Description": "РПГ гра",
+    "Deadline": "2024-08-20T00:00:00",
+    "Status": 2,
+    "ExecutorIds": [
+      1
+    ]
+  },
+  {
+    "Id": 4,
+    "Title": "Сайт",
+    "Description": "Ітернет магазин",
+    "Deadline": "2025-10-20T00:00:00",
+    "Status": 0,
+    "ExecutorIds": []
+  },
+  {
+    "Id": 5,
+    "Title": "Програма",
+    "Description": "Фітнес тренування",
+    "Deadline": "2025-12-25T00:00:00",
+    "Status": 0,
+    "ExecutorIds": []
+  },
+  {
+    "Id": 6,
+    "Title": "Лаба 1",
+    "Description": "ООП",
+    "Deadline": "2025-12-20T00:00:00",
+    "Status": 0,
+    "ExecutorIds": []
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "6BjmHinwAxw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ivan Kozak\\OneDrive\\Рабочий стол\\TaskPlanner\\TaskPlanner.DAL\\TaskPlanner.DAL.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ivan Kozak\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

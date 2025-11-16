@@ -1,0 +1,15 @@
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\bin\Debug\net8.0\TaskPlanner.DAL.deps.json
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\bin\Debug\net8.0\TaskPlanner.DAL.dll
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\bin\Debug\net8.0\TaskPlanner.DAL.pdb
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\bin\Debug\net8.0\TaskPlanner.BLL.dll
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\bin\Debug\net8.0\TaskPlanner.BLL.pdb
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.csproj.AssemblyReference.cache
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.AssemblyInfoInputs.cache
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.AssemblyInfo.cs
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlan.3C03A06B.Up2Date
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.dll
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\refint\TaskPlanner.DAL.dll
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\TaskPlanner.DAL.pdb
+C:\Users\Ivan Kozak\OneDrive\Рабочий стол\TaskPlanner\TaskPlanner.DAL\obj\Debug\net8.0\ref\TaskPlanner.DAL.dll

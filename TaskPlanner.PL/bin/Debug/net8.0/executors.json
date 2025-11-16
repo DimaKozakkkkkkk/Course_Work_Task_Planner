@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "FirstName": "Дмитро",
+    "LastName": "Козак",
+    "Position": "Тестувальник"
+  },
+  {
+    "Id": 2,
+    "FirstName": "Ілля",
+    "LastName": "Любченко",
+    "Position": "Кріейтор"
+  },
+  {
+    "Id": 3,
+    "FirstName": "Тетяна",
+    "LastName": "Постернак",
+    "Position": "Кріейт-менеджер"
+  }
+]
